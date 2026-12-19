@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Board | Guestbook</title>
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
+</head>
+<body class="com_board">
+    <header>
+        <nav class="nav-bar">
+            <ul class="nav-links">
+                <li><a href="meet-your-guide.html">Your Guide</a></li>
+                <li><a href="destinations.html">Film Strips</a></li>
+                <li><a href="travel-gear.html">Pack List</a></li>
+                <li class="logo"><a href="index.html"></a></li>
+                <li><a href="field-notes.html">Field Notes</a></li>
+                <li><a href="com_board.html">Guestbook</a></li>
+                <li><a href="index.html#submit-heading">Stamp the Passport</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="passport-page">
+    <div class="passport-page-header">
+            <span class="passport-eyebrow">TRAVELER LOG</span>
+            <h1>Traveler Passport Stamps</h1>
+            <p class="passport-intro">
+                Every great adventure starts with a tip from someone who's already been there. Browse recommendations from fellow travelers—or <a href="index.html#submit-heading" class="stamp-cta">Stamp the Passport ↗</a> to drop your own favorite spot.
+            </p>
+        </div>
+    <div id="community-feed" class="community-feed" aria-label="Recommendations From Other Travelers">
+            <h2>Traveler Postcards</h2>
+            <article class="rec-card">
+                <h3>Grindavík, Iceland <span class="type-tag">Scenic Landmarks</span> </h3>
+                <p>Take a dip in the Blue Lagoon, but make sure to not get your hair wet. Then enjoy dinner at the Lava Restaurant and request a wake-up call to see the Northern Lights.</p>
+                <p class="rec-meta"><strong>Travel Essential:</strong> Softshell windproof jacket; <em>Submitted by: Amanda H.</em></p>
+            </article>
+        </div>
+</section>
+</body>
+</html>
