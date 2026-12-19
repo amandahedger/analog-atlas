@@ -42,12 +42,14 @@ a:focus {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0.65rem 5%;
-    min-height: 76px;
     list-style: none;
+    max-width: 1350px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    min-height: 76px;
 }
+
 .nav-bar ul > li {
     flex: 1;
     text-align: center;
@@ -61,7 +63,7 @@ a:focus {
     background-size: cover;
     border: 2px solid #fff;
     flex-shrink: 0;
-    margin-top: 15px;
+    margin-top: 4px;
     position: relative;
     overflow: hidden;
 }
@@ -145,7 +147,7 @@ body.home-page {
 }
 .about h1 {
     margin-top: 0px;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Georgia', serif;
     font-size: 1.85rem;
     font-weight: bold;
     color: #000000;
@@ -575,27 +577,44 @@ body.destination-page {
     margin: 0 auto;
     padding: 2.5rem 0 4rem 0; 
 }
-.page-header h1 {
-    font-size: 2.25rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    margin-top: 0;
-    margin-bottom: 1rem;
+.page-header {
+    max-width: 720px;
+    margin: 0 auto 2.5rem auto;
+    padding: 1.5rem 2rem;
     text-align: center;
-    color: #2c2a29;
+    border-top: 2px solid #18181b;
+    border-bottom: 2px solid #18181b;
+    position: relative;
+}
+.page-header h1 {
+    font-family: 'Montserrat', "Helvetica", sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin: 0 0 0.75rem 0;
+    color: #18181b;
 }
 .destinations-intro {
     font-family: 'Lora', Georgia, serif;
     font-size: 1.05rem;
     line-height: 1.65;
-    color: #3d3832; /* 10.1:1 contrast on #f5f0e6 cream background */
-    max-width: 680px;
-    margin: 0 auto 2rem auto;
-    padding: 0 1.25rem;
-    text-align: center;
+    color: #3d3832;
+    max-width: 600px;
+    margin: 0 auto;
 }
 .destinations-intro strong {
-    color: #1e2822;
+    display: inline-block;
+    background-color: #b85d43;
+    color: #fdfbf7;
+    font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.15rem 0.55rem;
+    border-radius: 3px;
+    transform: rotate(-1deg);
+    box-shadow: 2px 2px 0px #18181b;
 }
 body.destination-page h2 {
     display: inline-block;
@@ -619,6 +638,9 @@ body.destination-page h2 {
     position: relative;
     display: flex;
     gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
     background-color: #18181b;
     background-image: 
         repeating-linear-gradient(
@@ -901,7 +923,7 @@ body.field-notes-page {
   min-height: 48px; 
   padding: 0.75rem 1.35rem;
   background-color: #0e1b13;
-  color: #692626;
+  color: #692626; 
   font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
   font-size: 0.9rem;
   font-weight: 700;
@@ -1183,7 +1205,130 @@ body.gear-page {
 }
 
 /* ============================================
-   4. MOBILE SCREENS | Style for mobile screens
+   4. COMMUNITY BOARD | Submission for passport
+   ============================================ */
+.passport-page {
+    background-color: #f4f1ea;
+    color: #1e293b;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid #d6d3d1;
+    box-shadow: inset 0 0 24px rgba(120, 113, 108, 0.15), 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.passport-page-header {
+    text-align: center;
+    padding-bottom: 1.75rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px dashed #a8a29e;
+}
+.passport-eyebrow {
+    display: inline-block;
+    font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #991b1b;
+    border: 1.5px solid #991b1b;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    margin-bottom: 0.85rem;
+    transform: rotate(-0.8deg);
+}
+.passport-page-header h1 {
+    font-family: 'Montserrat', "Helvetica", sans-serif;
+    font-size: 2.25rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1e3a8a;
+    margin: 0 0 0.75rem 0;
+}
+.passport-intro {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #44403c;
+    max-width: 620px;
+    margin: 0 auto;
+}
+.stamp-cta {
+    display: inline-block;
+    font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #1e3a8a;
+    border: 2px double #1e3a8a;
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+    text-decoration: none;
+    transform: rotate(1deg);
+    transition: all 0.2s ease;
+}
+.stamp-cta:hover {
+    background-color: #1e3a8a;
+    color: #f4f1ea;
+    transform: rotate(0deg) scale(1.03);
+}
+.privacy-note {
+    font-size: 0.85rem;
+    color: #57534e;
+    margin-bottom: 1.25rem;
+}
+.passport-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.passport-stamp {
+    background-color: transparent;
+    color: #1e3a8a;
+    border: 3px double #1e3a8a;
+    border-radius: 10px;
+    padding: 1.15rem;
+    transform: rotate(-1deg);
+    transition: transform 0.2s ease;
+}
+.passport-stamp:nth-child(even) {
+    color: #991b1b;
+    border-color: #991b1b;
+    transform: rotate(1.2deg);
+}
+.passport-stamp:hover {
+    background-color: #1e3a8a;
+    color: #f4f1ea;
+    transform: rotate(0deg) scale(1.03);
+}
+.stamp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.stamp-header h4 {
+    margin: 0 0 0.2rem 0;
+}
+.stamp-date {
+    border: 1px solid currentColor;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.stamp-tip {
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 0.85rem;
+}
+
+
+/* ============================================
+   5. MOBILE SCREENS | Style for mobile screens
    ============================================ */
 @media (max-width: 950px) {
     .notes-grid {
