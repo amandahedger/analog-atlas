@@ -6,16 +6,19 @@
     <title>Destinations | Film Roll</title>
     <link rel="icon" href="images/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
 </head>
 <body class="destination-page">
     <header>
         <nav class="nav-bar">
             <ul class="nav-links">
-                <li><a href="meet-your-guide.html">Meet Your Guide</a></li>
-                <li><a href="travel-gear.html">Travel Gear</a></li>
-                <li class="logo"><a href="index.html" aria-label="Unlock the World Home"></a></li>
-                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="meet-your-guide.html">Your Guide</a></li>
+                <li><a href="destinations.html">Film Strips</a></li>
+                <li><a href="travel-gear.html">Pack List</a></li>
+                <li class="logo"><a href="index.html"></a></li>
                 <li><a href="field-notes.html">Field Notes</a></li>
+                <li><a href="com_board.html">Guestbook</a></li>
+                <li><a href="index.html#submit-heading">Stamp the Passport</a></li>
             </ul>
         </nav>
     </header>
@@ -26,7 +29,7 @@
         Click or select any film roll below to read the full journal entry from that trip in my <strong>Field Notes</strong>.
         </p>
     </div>
-        <h2>London, England</h2>
+        <h2 id="london">London, England</h2>
     <a href="field-notes.html#london" class="film-strip">
         <div class="film-frame">
             <img src="images/london/london-eye.jpg" alt="London Eye lit up at night">
@@ -47,22 +50,22 @@
             <img src="images/london/corner-building.jpg" alt="Corner of street during evening walk">
         </div>
         <div class="film-frame">
-            <img src="images/london/gov-building.jpg" alt="Government building in the heart of London>
+            <img src="images/london/gov-building.jpg" alt="Government building in the heart of London" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/london/harry-potter.jpg" alt="Harry Potter outside the theatre at the West End">
+            <img src="images/london/harry-potter.jpg" alt="Harry Potter outside the theatre at the West End" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/london/palace.jpg" alt="Buckingham Palace gates">
+            <img src="images/london/palace.jpg" alt="Buckingham Palace gates" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/london/underground.jpg" alt="Entrance to the London Underground subway system">
+            <img src="images/london/underground.jpg" alt="Entrance to the London Underground subway system" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/london/west-end.jpg" alt="Street decorations in the West End">
+            <img src="images/london/west-end.jpg" alt="Street decorations in the West End" loading="lazy">
         </div>
     </a>
-    <h2>Vancouver, Canada</h2>
+    <h2 id="van">Vancouver, Canada</h2>
     <a href="field-notes.html#van" class="film-strip">
         <div class="film-frame">
             <img src="images/vancouver/sea-wall.jpg" alt="Sea Wall by Stanley Park">
@@ -77,28 +80,28 @@
             <img src="images/vancouver/bridge.jpg" alt="Lions Gate Bridge view from Stanley Park">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/steveston.jpg" alt="Steveston cafe aka 'Granny's Diner' from Once Upon a Time>
+            <img src="images/vancouver/steveston.jpg" alt="Steveston cafe aka 'Granny's Diner' from Once Upon a Time">
         </div>
         <div class="film-frame">
             <img src="images/vancouver/sus-bridge.jpg" alt="Capilano Suspension Bridge Park">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/bridge-shop.jpg" alt="Capilano Suspension Bridge shop decoration">
+            <img src="images/vancouver/bridge-shop.jpg" alt="Capilano Suspension Bridge shop decoration" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/dock.jpg" alt="Dock at Barnet Marine Park">
+            <img src="images/vancouver/dock.jpg" alt="Dock at Barnet Marine Park" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/granville-island.jpg" alt="Entrance to Granville Island and Market">
+            <img src="images/vancouver/granville-island.jpg" alt="Entrance to Granville Island and Market" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/lynn-canyon.jpg" alt="Hike at Lynn Canyon through waterfalls">
+            <img src="images/vancouver/lynn-canyon.jpg" alt="Hike at Lynn Canyon through waterfalls" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/vancouver/stanley-park.jpg" alt="Rock formation around the Sea Wall in Stanley Park">
+            <img src="images/vancouver/stanley-park.jpg" alt="Rock formation around the Sea Wall in Stanley Park" loading="lazy">
         </div>
     </a>
-    <h2>Salem, Massachusetts</h2>
+    <h2 id="salem">Salem, Massachusetts</h2>
     <a href="field-notes.html#salem" class="film-strip">
         <div class="film-frame">
             <img src="images/salem/boat-house.jpg" alt="Marine House at the pier near Seven Gables House">
@@ -119,19 +122,19 @@
             <img src="images/salem/witch-house.jpg" alt="Salem Witch House Museum">
         </div>
         <div class="film-frame">
-            <img src="images/salem/flowers.jpg" alt="Flowers along the sidewalk on the sreet in Salem">
+            <img src="images/salem/flowers.jpg" alt="Flowers along the sidewalk on the sreet in Salem" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/salem/memorial.jpg" alt="Memorial for John Proctor at the Salem Cemetery">
+            <img src="images/salem/memorial.jpg" alt="Memorial for John Proctor at the Salem Cemetery" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/salem/salem-hike.jpg" alt="Hike at a nearby park in Lynn">
+            <img src="images/salem/salem-hike.jpg" alt="Hike at a nearby park in Lynn" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/salem/seagull.jpg" alt="Seagull along the beach">
+            <img src="images/salem/seagull.jpg" alt="Seagull along the beach" loading="lazy">
         </div>
     </a>
-    <h2>Portland, Oregon</h2>
+    <h2 id="portland">Portland, Oregon</h2>
     <a href="field-notes.html#portland" class="film-strip">
         <div class="film-frame">
             <img src="images/portland/bella-house-copy.jpg" alt="Twilight Bella's House filming location">
@@ -152,17 +155,17 @@
             <img src="images/portland/waterfall.jpg" alt="Multnomah Falls tourist attraction">
         </div>
         <div class="film-frame">
-            <img src="images/portland/beach.jpg" alt="Beachfront in Florence">
+            <img src="images/portland/beach.jpg" alt="Beachfront in Florence" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/portland/park.jpg" alt="Park and Nature reserve in Eugene">
+            <img src="images/portland/park.jpg" alt="Park and Nature reserve in Eugene" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/portland/u-oregon.jpg" alt="Elephant Statue on University of Oregon Campus">
+            <img src="images/portland/u-oregon.jpg" alt="Elephant Statue on University of Oregon Campus" loading="lazy">
         </div>
 
     </a>
-    <h2>Nassau/Castaway Cay, Bahamas</h2>
+    <h2 id="bahamas">Nassau/Castaway Cay, Bahamas</h2>
     <a href="field-notes.html#bahamas" class="film-strip">
         <div class="film-frame">
             <img src="images/bahamas/anchor.jpg" alt="Anchor on Disney Island">
@@ -183,19 +186,19 @@
             <img src="images/bahamas/sunrise.jpg" alt="Sunrise on the Cruise Ship">
         </div>
         <div class="film-frame">
-            <img src="images/bahamas/lookout-tower.jpg" alt="Lookout tower at Castaway Cay">
+            <img src="images/bahamas/lookout-tower.jpg" alt="Lookout tower at Castaway Cay" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/bahamas/pool-deck.jpg" alt="Pooldeck on the Disney Dream">
+            <img src="images/bahamas/pool-deck.jpg" alt="Pooldeck on the Disney Dream" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/bahamas/ship.jpg" alt="Piece of the ship">
+            <img src="images/bahamas/ship.jpg" alt="Piece of the ship" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/bahamas/slide.jpg" alt="Aquaduck waterslide on the Disney Dream">
+            <img src="images/bahamas/slide.jpg" alt="Aquaduck waterslide on the Disney Dream" loading="lazy">
         </div>
     </a>
-    <h2>Edinburgh, Scotland</h2>
+    <h2 id="edinburgh">Edinburgh, Scotland</h2>
     <a href="field-notes.html#edinburgh" class="film-strip">
         <div class="film-frame">
             <img src="images/edinburgh/airbnb.jpg" alt="Garden at the Airbnb in Edinburgh">
@@ -216,19 +219,19 @@
             <img src="images/edinburgh/st-andrews.jpg" alt="St. Andrews Sea Wall">
         </div>
         <div class="film-frame">
-            <img src="images/edinburgh/beach.jpg" alt="St. Andrews beachfront">
+            <img src="images/edinburgh/beach.jpg" alt="St. Andrews beachfront" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/edinburgh/castle.jpg" alt="Edinburgh Castle">
+            <img src="images/edinburgh/castle.jpg" alt="Edinburgh Castle" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/edinburgh/courtyard.jpg" alt="Courtyard in a neighborhood in Edinburgh">
+            <img src="images/edinburgh/courtyard.jpg" alt="Courtyard in a neighborhood in Edinburgh" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/edinburgh/famous-street.jpg" alt="Very well known street in Scotland">
+            <img src="images/edinburgh/famous-street.jpg" alt="Very well known street in Scotland" loading="lazy">
         </div>
     </a>
-    <h2>Paris, France</h2>
+    <h2 id="paris">Paris, France</h2>
     <a href="field-notes.html#paris" class="film-strip">
         <div class="film-frame">
             <img src="images/paris/morning-tower.jpg" alt="Eiffel Tower during sunrise walk">
@@ -249,13 +252,13 @@
             <img src="images/paris/hotel.jpg" alt="Hotel accommodation for our stay in Paris">
         </div>
         <div class="film-frame">
-            <img src="images/paris/louvre.jpg" alt="Famous Louvre Museum pyramid in Paris">
+            <img src="images/paris/louvre.jpg" alt="Famous Louvre Museum pyramid in Paris" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/paris/night-tower.jpg" alt="Eiffel Tower lit up at night">
+            <img src="images/paris/night-tower.jpg" alt="Eiffel Tower lit up at night" loading="lazy">
         </div>
     </a>
-    <h2>Los Angeles, California</h2>
+    <h2 id="losangeles">Los Angeles, California</h2>
     <a href="field-notes.html#losangeles" class="film-strip">
         <div class="film-frame">
             <img src="images/la/pacific-park.jpg" alt="Pacific Park at Santa Monica Pier">
@@ -276,16 +279,16 @@
             <img src="images/la/river-ride.jpg" alt="Water ride at Disneyland LA">
         </div>
         <div class="film-frame">
-            <img src="images/la/santa-monica.jpg" alt="Santa Monica Pier rides view from the beach">
+            <img src="images/la/santa-monica.jpg" alt="Santa Monica Pier rides view from the beach" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/la/santa-pier.jpg" alt="Pier at Santa Monica Beach">
+            <img src="images/la/santa-pier.jpg" alt="Pier at Santa Monica Beach" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/la/universal-globe.jpg" alt="Famous globe at Universal Studios Hollywood">
+            <img src="images/la/universal-globe.jpg" alt="Famous globe at Universal Studios Hollywood" loading="lazy">
         </div>
     </a>
-    <h2>Orlando, Florida</h2>
+    <h2 id="orlando">Orlando, Florida</h2>
     <a href="field-notes.html#orlando" class="film-strip">
         <div class="film-frame">
             <img src="images/orlando/bank.jpg" alt="Goblin working at the Gringotts Bank">
@@ -306,19 +309,19 @@
             <img src="images/orlando/hogwarts.jpg" alt="Hogwarts Castle at Universal Studios Orlando">
         </div>
         <div class="film-frame">
-            <img src="images/orlando/ocean.jpg" alt="Beach stop just outside of the city of Orlando">
+            <img src="images/orlando/ocean.jpg" alt="Beach stop just outside of the city of Orlando" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/orlando/train-station.jpg" alt="Platform 9 and 3 quarters in Harry Potter world">
+            <img src="images/orlando/train-station.jpg" alt="Platform 9 and 3 quarters in Harry Potter world" loading="lazy">
         </div>
         <div class="film-frame">
-            <img src="images/orlando/plane.jpg" alt="First plane ride while landing">
+            <img src="images/orlando/plane.jpg" alt="First plane ride while landing" loading="lazy">
         </div>
     </a>
 </main>
 
 <footer>
-    <p>&copy; 2026 Unlock the World. All rights reserved.</p>
+    <p>&copy; 2026 Analog Atlas. All rights reserved.</p>
 </footer>
 </body>
 </html>
