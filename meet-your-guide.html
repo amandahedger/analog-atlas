@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meet Your Guide</title>
+    <title>Meet Your Guide | Analog Atlas</title>
     <link rel="icon" href="images/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="guide-page">        
     <header>
-        <nav class="nav-bar">
+        <nav class="nav-bar" aria-label="Main Navigation">
             <ul class="nav-links">
-                <li><a href="meet-your-guide.html">Meet Your Guide</a></li>
-                <li><a href="travel-gear.html">Travel Gear</a></li>
-                <li class="logo"><a href="index.html" aria-label="Unlock the World Home"></a></li>
-                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="meet-your-guide.html" aria-current="page">Your Guide</a></li>
+                <li><a href="destinations.html">Film Strips</a></li>
+                <li><a href="travel-gear.html">Pack List</a></li>
+                <li class="logo"><a href="index.html" aria-label="Analog Atlas Home"></a></li>
                 <li><a href="field-notes.html">Field Notes</a></li>
+                <li><a href="com_board.html">Guestbook</a></li>
+                <li><a href="index.html#submit-heading">Stamp the Passport</a></li>
             </ul>
         </nav>
     </header>
@@ -23,22 +25,22 @@
     <div class="polaroid">
         <div class="polaroid-wrap">
             <div class="guide-photo">
-                <img src="images/tour-guide.jpg" alt="Portrait the tour guide Amanda" class="user-photo">
+                <img src="images/tour-guide.jpg" alt="Portrait of the tour guide Amanda" class="user-photo">
             </div>
-            <img src="images/polaroid.jpg" alt="makeshift polaroid" class="photo-frame">
-            <p class="polaroid-caption">Tour Guide: Amanda</p>
+            <img src="images/polaroid.jpg" alt="makeshift polaroid" aria-hidden="true" class="photo-frame">
+            <p class="polaroid-caption">Your Guide: Amanda</p>
         </div>
     </div>
-    <section class="departure-board">
+    <section class="departure-board" aria-label="Departure Board">
         <div class="board-heading">
             <div class="title">
-                <h1>DEPARTURES | ORIGINS</h1>
+                <h1>TERMINAL BRIEFING | FLIGHT PLAN</h1>
             </div>
-            <span class="clock">GATE 2017 | DELAYED</span>
+            <span class="clock">GATE 2017 | DELAYED &rarr; PRE-BOARDING </span>
         </div>
         <div class="board-column" aria-hidden="true">
             <span>STOP</span>
-            <span>DESTINATION</span>
+            <span>FLIGHT NOTES</span>
             <span>STATUS</span>
         </div>
         <ol class="flight-list">
@@ -46,8 +48,8 @@
                 <span class="flight-num">CA1025</span>
                 <div class="flight-info">
                     <strong class="destination">PRE-BOARDING</strong>
-                    <p class="details"> I didn't grow up a well-rounded traveler, but a last-minute border crossing in 2017 immediately sparked a love for global traveling. Get a peek inside my camera roll here:
-                        <a href="destinations.html" class="board-link destination-link">Film Roll</a>
+                    <p class="details"> First lesson of travel, it doesn't always go as planned. The delayed start didn't stop the momentum or the camera roll. Get a glimpse of the film strips from my adventures here:
+                        <a href="destinations.html#london" class="board-link destination-link">Film Strips</a>
                     </p>
                 </div>
                 <span class="status status-boarding">BOARDING</span>
@@ -56,8 +58,8 @@
                 <span class="flight-num">EN0126</span>
                 <div class="flight-info">
                     <strong class="destination">DOORS CLOSING</strong>
-                    <p class="details">With each destination I have left a piece of myself there, and in return brought a lesson home. Learn about the highlights and takeaways here:
-                        <a href="field-notes.html" class="board-link notes-link">Field Notes</a>
+                    <p class="details">With each new destination I have left a piece of myself, and in return come home with a new perspective. Check out the observations and lessons that stick with me here:
+                        <a href="field-notes.html#vancouver" class="board-link notes-link">Field Notes</a>
                     </p>
                 </div>
                 <span class="status status-final">FINAL BOARDING CALL</span>
@@ -66,8 +68,8 @@
                 <span class="flight-num">BA0419</span>
                 <div class="flight-info">
                     <strong class="destination">GATE CLOSED</strong>
-                    <p class="details">Since becoming an avid traveler lessons aren't the only thing I have gained insight on. Browse my personal recommendations to make traveling easier here:
-                        <a href="travel-gear.html" class="board-link gear-link">Travel Gear</a>
+                    <p class="details">Over time I have learned the importance of being prepared for the unexpected. Make sure you're ready by checking my personal gear recommendations here:
+                        <a href="travel-gear.html" class="board-link gear-link">Pack List</a>
                     </p>
                 </div>
                 <span class=" status status-departed">DEPARTED</span>
@@ -77,7 +79,7 @@
 </main>
 
 <footer>
-        <p>&copy; 2026 Unlock the World. All rights reserved.</p>
+        <p>&copy; 2026 Analog Atlas. All rights reserved.</p>
 </footer>
 
 </body>
