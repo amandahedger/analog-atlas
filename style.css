@@ -935,8 +935,7 @@ body.field-notes-page {
 .gear-cta-btn:hover,
 .gear-cta-btn:focus-visible {
   background-color: #9a3412;
-  border-color: #9a3412;
-  color: #f5f0e6; /* 6.3:1 contrast ratio */
+  color: #f5f0e6; 
   outline: 3px solid #18211b;
   outline-offset: 3px;
 }
